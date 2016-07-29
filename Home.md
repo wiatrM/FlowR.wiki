@@ -5,7 +5,9 @@
 
 #Motivation
 But why we need this?
+
 FlowR will:
+
 1. Track your task from all devices, tools and programs you like and combine them! For example: want to go out running every Monday? Create a repetition task on Monday and install plugin that will integrate your FlowR account to Fit Bracelet, Android step tracking or Endomondo. Task will be automatically track your progress and report when you're done. 
 2. Be opened to everyone. API will be well-known and simple so everyone can write plugins that they need. You are a programmer and want to be more productive at coding? Just create a habit for 10 GIT commits per day and than integrate your IDE (or write your own sript/plugin) that will report your progress to our API.
 3. Change your daily bad-habits and 'all well known' procrastination using Getting Things Done technique:
