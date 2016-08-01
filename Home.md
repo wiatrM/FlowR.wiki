@@ -35,7 +35,7 @@ And of course FlowR will be open source!
 
 [[Tests overview|tests]]
 
-[[Tools used in FlowR|tools]]
+[[Tools used in FlowR|Tools used in FlowR]]
 
 ##Ideas
 [[New ideas|ideas]]
