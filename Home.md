@@ -26,21 +26,21 @@ And of course FlowR will be open source!
 
 #Sites on this wiki:
 ##Documentation
-[[General documentation|general-doc]]
+[[General documentation|General documentation]]
 
-[[Technical documentation|technical-doc]]
+[[Technical documentation|Technical documentation]]
 
 ##Platform description
-[[Building FlowR|building]]
+[[Getting Started|Getting Started]]
 
-[[Tests overview|tests]]
+[[Tests overview|Tests overview]]
 
 [[Tools used in FlowR|Tools used in FlowR]]
 
 ##Ideas
-[[New ideas|ideas]]
+[[New ideas|New ideas]]
 
 ##Other
-[[People involved|people]]
+[[People involved|People involved]]
 
-[[Licence|licence]]
+[[Licence|Licence]]
