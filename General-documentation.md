@@ -13,24 +13,27 @@ So our embeded UML img will be like: `http://uml.mvnsearch.org/github/wiatrM/Flo
 
 ###TEST:
 Inside `/doc/uml` there is a `test.puml` file with source:
-`@startuml`
 
-`package "PlantUML Repository" {`
-    `[Gitlab]`
-    `[Github]`
-    `[Github Gist]`
-    `[中文仓库]`
-`}`
-
-`[PlantUMLRenderServlet] --> [Gitlab]`
-`[PlantUMLRenderServlet] --> [Github]`
-`[PlantUMLRenderServlet] --> [Github Gist]`
-
-`HTTP <-- [PlantUMLRenderServlet]`
-
-`@enduml `
+```
+@startuml
+package "PlantUML Repository" {
+     [Gitlab]
+     [Github]
+     [Github Gist]
+     [中文仓库]
+}
+[PlantUMLRenderServlet] --> [Gitlab]
+[PlantUMLRenderServlet] --> [Github]
+[PlantUMLRenderServlet] --> [Github Gist]
+HTTP <-- [PlantUMLRenderServlet]
+@enduml
+```
 
 So the link to image will be: http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml
+
 Embeded:
 ![](http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml)
+
+- There is a plugin for IntelliJ to quick render .puml files: http://plugins.jetbrains.com/plugin/?idea&id=7017
+
 #User Stories
