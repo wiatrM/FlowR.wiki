@@ -13,5 +13,5 @@ So our embeded UML img will be like: `http://uml.mvnsearch.org/github/wiatrM/Flo
 
 TEST:
 
-![](ttp://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml)
+![](http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml)
 #User Stories
