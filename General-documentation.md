@@ -11,7 +11,26 @@
 
 So our embeded UML img will be like: `http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/**<UML name.puml>**`
 
-TEST:
+###TEST:
+Inside `/doc/uml` there is a `test.puml` file with source:
+`@startuml`
 
+`package "PlantUML Repository" {`
+    `[Gitlab]`
+    `[Github]`
+    `[Github Gist]`
+    `[中文仓库]`
+`}`
+
+`[PlantUMLRenderServlet] --> [Gitlab]`
+`[PlantUMLRenderServlet] --> [Github]`
+`[PlantUMLRenderServlet] --> [Github Gist]`
+
+`HTTP <-- [PlantUMLRenderServlet]`
+
+`@enduml `
+
+So the link to image will be: http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml
+Embeded:
 ![](http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml)
 #User Stories
