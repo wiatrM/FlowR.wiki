@@ -31,6 +31,7 @@ HTTP <-- [PlantUMLRenderServlet]
 So the link to image will be: http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml
 
 Embeded:
+
 ![](http://uml.mvnsearch.org/github/wiatrM/FlowR/blob/development/doc/uml/test.puml)
 
 - There is a plugin for IntelliJ to quick render .puml files: http://plugins.jetbrains.com/plugin/?idea&id=7017
