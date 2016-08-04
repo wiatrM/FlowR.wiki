@@ -26,4 +26,8 @@ You can also configure PuTTY to login to vagrant machine: https://github.com/Var
 Or uncomment `vb.gui = true` inside your Vagrantfile to run GUI with vagrant up (no need to ssh).
 
 ##Running gulp tasks on Vagrant box
-@TODO
+On vagrant console type:
+
+`gulp build`
+
+To build all the client files.
